@@ -10,7 +10,12 @@ source-recomp. Nothing is emulated.
 - Both titles are installed on the Pi and play, with the offline Steam
   stand-in and with the Steam client (x86, under box64).
 - The source is `source/`, a submodule pointing to
-  archie2x-upstream/source-recomp, branch linux-arm64. Upstream is
+  archie2x-upstream/source-recomp, branch game2pi. game2pi is upstream main
+  with these topic branches merged, each one a future PR: build/linux-arm64,
+  build/gcc, fix/gcc-bugs, fix/steam-vtable-slots, feat/steam-stub-id-env,
+  fix/pe-plugin-coarse-mtime. Plus the Emacs ignore, which never goes into a
+  PR. linux-arm64 (tag tickets-2026-12-04) is frozen because the issues link
+  to its commits. Upstream is
   kanapitsas/source-recomp. Issues there: #69 (is a Linux ARM64 PR welcome?)
   and #70-#73 (fixes on our branch). Wait for an answer on #69 before opening PRs.
 - `make build` / `make install` have not been run yet. The Pi has the
